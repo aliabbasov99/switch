@@ -1,0 +1,445 @@
+:root {
+    --open-green: #54d154;
+    --dark-green: #2b9b2b;
+    --grey: #f1f1f1;
+    --dark-grey: #818181;
+    --grey-footer: #333;
+    --grey-dark-footer: #222;
+    --black-footer: #111;
+}
+.bg-white, .bg-grey{
+    color: var(--dark-grey);
+}
+.bg-green {
+    background-color: #54d154;
+}
+.bg-dark-green {
+    background-color: var(--dark-green);
+}
+.bg-grey {
+    background-color: var(--grey);
+}
+.cwhite {
+    color:white!important;
+}
+.bg-grey-footer {
+    background-color: #333;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: url("../img/bg-1.jpg") center/cover;
+    height: 100vh;
+}
+menu {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+menu li {
+    margin: 0px 10px;
+    padding: 5px 0;
+    font-size: 1em;
+    color: #fff;
+    font-family: "Proxima Nova";
+    border-top: 2px solid transparent;
+}
+.nautilius{
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Nautilus Pompilius";
+    text-align: center;
+}
+#header-content {
+    text-align: center;
+}
+#scroll-down {
+    margin-bottom: 2vh;
+}
+#search {
+    margin: 6px;
+    display: flex;
+    opacity: 80%;
+}
+#search input {
+    border-radius: 10px 0 0 10px;
+    border: none;
+    padding: 5px 10px;
+}
+#search input:focus {
+    outline: none;
+}
+#search button {
+    border-radius: 0 10px 10px 0;
+    border: none;
+    background-color: white;
+}
+h1 {
+    font-size: 2em;
+    color: #ffffff;
+    font-weight: bold;
+    font-family: "Montserrat";
+}
+h2 {
+    font-size: 20px;
+    letter-spacing: 4px;
+    color: #828181;
+    font-weight: 100;
+    padding-bottom: 10px;
+    font-family: "Montserrat";
+    text-align: center;
+    text-transform: uppercase;
+}
+h3 {
+    font-size: 24px;
+    padding-top: 20px;
+    color: #818181;
+    font-weight: bold;
+    font-family: "Proxima Nova";
+    text-align: center;
+}
+h4 {
+    font-size: 16px;
+    letter-spacing  : 3px;
+    color: #dddddd;
+    font-weight: 100;
+    font-family: "Montserrat";
+    text-align: center;
+}
+.bg-green, .bg-green h2 {
+    color: var(--dark-green);
+}
+
+hr {
+    height: 2px;
+    background-color: var(--dark-grey);
+    width: 43px;
+}
+.bg-green hr {
+    background-color: var(--dark-green);
+}
+#header-content button {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #ffffff;
+    font-family: "Proxima Nova";
+    text-align: center;
+    background-color: var(--open-green);
+    text-transform: uppercase;
+}
+main section {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 15px;
+    align-items: center;
+}
+article {
+    display: flex;
+    flex-direction: column;
+}
+article p {
+    text-align: center;
+}
+.article-icon{
+    color: var(--dark-green);
+    background-color: #54d15460;
+    border-radius: 15px ;
+    align-self: center;
+    float: auto;
+    font-size: 80px;
+    padding: 20px;  
+}
+.btn {
+    border: none;
+}
+.btn-lg {
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+.btn-md {
+    font-size: 1em;
+    padding: 5px 12px;
+    border-radius: 15px;
+}
+#scroll-down {
+    width: 120px;
+    align-self: center  ;
+}
+#what-we-do-btns{
+    display: flex;
+}
+#what-we-do-btns .btn {
+    font-size: 1em;
+    color: var(--dark-green);
+    font-family: "Proxima Nova";
+    padding: 4px;
+    text-align: center;
+    background-color: white;
+    border: 1px solid var(--dark-green);
+
+    
+}
+#what-we-do-btns .btn:first-child {
+    border-radius: 10px 0 0 10px;
+    background-color: #2b9b2b;
+    color: white;
+}
+#what-we-do-btns .btn:nth-child(2) {
+    background-color: white;
+}
+
+#what-we-do-btns .btn:last-child{
+    border-radius: 0 10px 10px 0;
+}
+
+#what-we-do-imgs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#testimonial {
+    font-size: 16px;
+color: #444444;
+font-family: "Proxima Nova";
+text-align: center; 
+width: 95vw;
+}
+article button {
+    align-self: center;
+    width: 120px;
+    margin: 24px;
+}
+#what-we-do-imgs img {
+    border-radius: 2px;
+    margin: 10px;
+    width: 100%;
+}
+#testimonial-author{
+    display: flex;
+    flex-direction: row;
+}
+#testimonial-author img{
+    width: 50px;
+    border-radius: 50%;
+    border: 4px solid var(--grey);
+}
+#testimonial-author b {
+    font-size: 16px;
+    color: #444444;
+    font-family: "Proxima Nova";
+}
+#testimonial-author span {
+    font-size: 16px;
+color: #cccccc;
+font-weight: bold;
+font-family: "Proxima Nova";
+}
+#author-data{
+    margin-left: 10px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+#brands {
+    margin-top: 1em;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+    width: 95%;
+    font-size: 3em;
+}
+
+#brands-btn {
+    background-color: #dddcdc;
+    margin-top: 30px!important;
+    color: #aca5a5;
+}
+#clients {
+    display: flex;
+    flex-wrap: wrap;
+        justify-content: center;
+    align-items: center;
+}
+.client  {
+    width: 200px;
+    margin: 1em;
+
+}
+.client img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.client hr {
+    margin: 10px 0;
+    justify-self: center;
+    height: 80px;
+    width: 2px;
+}
+.client-name {
+    font-size: 16px;
+    color: #ffffff;
+    font-family: "Proxima Nova";
+    display: block;
+    text-align: center;
+}
+.client-social-media {
+    background-color: #ffffff70;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    margin-top: 8px;
+    justify-self: center;
+    padding: 4px;
+}
+#work-with-us {
+    font-size: 19px;
+    color: #ffffff;
+    font-weight: 300;
+    font-family: "Proxima Nova";
+    text-align: center;
+    background-color: var(--open-green);
+}
+
+#footer-first {
+    color: #fff;
+    background-color: var(--grey-footer);
+}
+#footer-first .row p {
+    font-size: 1em;
+    color: #ccc;
+    font-family: "Proxima Nova";
+    text-align: center;
+}
+.posts {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.post img {
+    width: 60px;
+    margin: 8px;
+}
+.post {
+    display: flex;
+}
+.post-text{
+    display: flex;
+    flex-direction: column;
+}
+.post-text span:first-child {
+    font-size: 16px;
+    color: #cccccc;
+    font-weight: 100;
+    font-family: "Montserrat";
+    text-align: center;
+}
+.post-text span:last-child {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: 100;
+    font-family: "Montserrat";
+    border-radius: 4px;
+    align-self: baseline;
+    padding: 4px;
+}
+footer article {
+    padding-top: 1.5em;
+}
+form {
+    display: flex;
+    flex-direction: column;
+}
+form button {
+    width: 100%;
+    padding: 10px;
+    color: white;
+}
+form input ,textarea{
+    background-color: #434343;
+    padding: 8px 12px;
+    margin-top: 10px;
+    border: none;
+}
+textarea::placeholder {
+        font-family: "Poppins";
+}
+
+form input:focus, textarea:focus {
+    outline: none;
+}
+#footer-second {
+    background-color: var(--grey-dark-footer);
+    padding: 20px 0;
+    color: var(--black-footer);
+    display: flex;
+    flex-direction: column;
+}
+#footer-second hr {
+    color: var(--black-footer);
+    margin-top: 5px;
+    align-self: center;
+}
+
+/* desktop */
+@media only screen and (min-width: 768px) {
+    nav{
+        flex-direction: row;
+        align-items: initial;
+        justify-content: space-between;
+    }
+    menu {
+        flex-direction: row;
+    }
+    #header-content button {
+    font-size: 22px;
+    }
+    #logo {
+    padding: 6px;
+    margin-right: 180px;
+    }
+    h1 {
+        font-size: 3.5em;
+    }
+    .active, menu li:hover {
+        border-top: 2px solid var(--open-green)!important;
+        font-weight: bold!important;
+    }
+    .row {
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+}
+#what-we-do-imgs {
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    
+    justify-content: center;
+    flex-wrap: wrap;
+}
+#what-we-do-imgs img {
+    width: initial;
+}
+.row article {
+    max-width: 33.33%;
+    padding: 1em;
+}
+#testimonial {
+width: 50vw;
+}
+
+}
